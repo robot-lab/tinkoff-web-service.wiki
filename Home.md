@@ -17,6 +17,8 @@ In it, it is available to choose the algorithm used, parser, metric and other se
 
 After settings, you need to download one file with data to train the system. It file will be divided into training and test samles, on which the system will be trained. Next, by pressing **Submit** button, you send data and settings to the system for training. After this process, you get all info messages in text field under **Submit** button.
 
+***
+
 Other pages of site:
 - Authorization
 - Registration
