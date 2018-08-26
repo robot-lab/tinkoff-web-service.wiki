@@ -4,12 +4,12 @@ Our site has two base operating modes:
 2. Researcher
 
 At first mode user can use system to get prediction based on uploaded data. To do it need:
-1. Upload *.csv file with data about the purchased goods
-2. Upload *.csv file with cafe menu
-3. Press button **Predict!**
-4. Wait for time, which is neccessary to work of the system
-5. Get output statistic in field at the bottom of the page
-6. Download generated prediction by pressing **Download results** button
+1. Upload *.csv file with data with check numbers of possible purchases;
+2. Upload *.csv file with cafe menu;
+3. Press button **Predict!**;
+4. Wait for time, which is neccessary to work of the system;
+5. Get output statistic in field at the bottom of the page;
+6. Download generated prediction by pressing **Download results** button;
 
 Second mode is available only for members of scientific-research team.
 
