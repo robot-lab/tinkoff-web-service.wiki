@@ -1,5 +1,5 @@
 # Welcome to the tinkoff-web-service wiki!
-Our site have two base operating modes:
+Our site has two base operating modes:
 1. Predictor
 2. Researcher
 
